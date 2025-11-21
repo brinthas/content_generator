@@ -80,8 +80,8 @@ You must configure these in the Lambda console:
 
 - ##### Option B — Deploy using AWS CLI
     aws lambda update-function-code \
-        --function-name <your-function> \
-        --zip-file fileb://deployment_package.zip
+        --```json function-name <your-function> ```
+        --```json zip-file fileb://deployment_package.zip```
 
 ### API Usage:
 
@@ -98,7 +98,7 @@ https://your-api-id.execute-api.region.amazonaws.com/process_prompt
   "prompt": "Explain the concept of serverless computing.",
   "additionals": "Keep it simple."
 }
-
+```
 #### Sample Output
 
 ```json
@@ -106,6 +106,7 @@ https://your-api-id.execute-api.region.amazonaws.com/process_prompt
   "output": "<model-generated-text>",
   "execution_time": 1.42
 }
+```
 
 
 How it Works
@@ -133,7 +134,7 @@ Your Lambda execution role must include the following permission:
   ],
   "Resource": "*"
 }
-
+```
 
 ### Local Testing
 
@@ -149,7 +150,7 @@ event = {
 }
 
 print(lambda_handler(event))
-
+```
 
 ### License:
 
